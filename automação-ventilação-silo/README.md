@@ -51,7 +51,7 @@ Dessa forma, o sistema realiza o monitoramento contínuo e automatiza o acioname
 
 ### Protótipo físico
 
-automação-ventilação-silo/Imagens/Parte-fisica-TCC.jpg
+<img width="1020" height="768" alt="image" src="https://github.com/user-attachments/assets/84ad23a3-ab05-4456-b704-d44ec61996bf" />
 
 ### Circuito eletrônico
 
