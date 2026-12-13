@@ -55,7 +55,7 @@ automação-ventilação-silo/Imagens/Parte-fisica-TCC.jpg
 
 ### Circuito eletrônico
 
-![Circuito eletrônico](imagens/silo-circuito-TCC.jpg)
+<img width="1019" height="753" alt="image" src="https://github.com/user-attachments/assets/d44e686f-5128-49f2-8987-8c9f08f5783b" />
 
 ## 📁 Estrutura do Repositório
 
