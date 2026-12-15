@@ -21,7 +21,7 @@ for linha in pagina_clientes.iter_rows(min_row=2):
     telefone = linha[1].value
     vencimento = linha[2].value
     
-    mensagem = f'Olá {nome} seu boleto vence no dia {vencimento.strftime('%d/%m/%Y')}. Favor pagar no link https://www.link_do_pagamento.com'
+        mensagem = f'Olá {nome} seu boleto vence no dia {vencimento.strftime("%d/%m/%Y")}. Favor pagar no link https://www.link_do_pagamento.com'
 
     # Criar links personalizados do whatsapp e enviar mensagens para cada cliente
     # com base nos dados da planilha
